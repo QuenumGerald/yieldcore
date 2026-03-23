@@ -1,0 +1,22 @@
+{
+  "name": "yieldcore",
+  "version": "1.0.0",
+  "description": "YieldCore — self-funding DeFi agent. Launches a token on Base via Bankr Agent API, earns 1.2% trading fees, and pays for its own LLM inference through the Bankr LLM Gateway (Claude, Gemini, GPT).",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "demo": "tsx src/demo.ts",
+    "yieldcore": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "openai": "^6.32.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
